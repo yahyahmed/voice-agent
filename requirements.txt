@@ -1,0 +1,17 @@
+streamlit==1.53.1
+openai-whisper==20231214
+torch==2.2.0
+torchaudio==2.2.0
+torchcodec==0.9
+transformers==4.36.2
+librosa==0.10.0
+scipy==1.11.4
+langdetect==1.0.9
+numpy==1.24.3
+gTTS==2.4.0
+sounddevice==0.4.6
+soundfile==0.12.1
+
+
+
+
